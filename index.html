@@ -93,6 +93,8 @@
   #visor .oro{background:linear-gradient(170deg,#fff6d6,#ffe08a);padding:34px 24px 18px;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 140px rgba(255,215,0,.6)}
   #visor h2{font:400 clamp(1.8rem,7vw,2.5rem)/1.08 var(--titulo);color:var(--rojo);text-align:center;text-wrap:balance}
   #visor .oro figcaption p+p{margin-top:.8em}
+  #visor .oro figcaption{font-size:clamp(1.04rem,2.5vw,1.16rem);padding-top:12px}#visor .oro figcaption p:first-child,#visor .oro figcaption p:nth-child(4){font-weight:500;color:#a01028}
+  @media (max-height:700px){#visor .oro{padding:20px 18px 8px}#visor .oro figcaption{font-size:1rem;line-height:1.32}}
 
   /* Foto que sale de cada regalo */
   #visor{position:fixed;inset:0;z-index:65;display:grid;place-items:center;padding:calc(var(--sat) + 20px) 20px calc(var(--sab) + 20px);
@@ -242,7 +244,9 @@ const TEXTOS = {
   oroTitulo: "Feliz Navidad, amorcito",
   oro: [
     "Este regalo tenía que esperar hasta hoy, porque es el más importante: te amo.",
-    "Gracias por estos 10 meses, por tus risas y por haberme dicho que sí. De todo lo que me podía traer la Navidad, yo ya tenía lo mejor: a ti.",
+    "Gracias por estos 10 meses. Gracias por decirme que sí para volver a ser pareja, y por ese otro sí, el de nuestra promesa. Los dos los llevo guardados en el corazón.",
+    "Créeme que me ha gustado todo, desde el primer día. Me gustan tus bromas, cómo te ríes de mí, tu forma de hablar y cada cosa que hacemos juntos. Contigo siento una felicidad enorme y, al mismo tiempo, muchísima paz.",
+    "De todo lo que me podía traer la Navidad, yo ya tenía lo mejor: a ti.",
     "Que esta sea la primera de todas las que nos faltan juntos."
   ],
   saludo: "Amorcito:",
